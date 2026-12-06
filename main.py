@@ -38,7 +38,8 @@ while choice !=7:
         service.delete_expense(user_index)
         print("Expense Deleted Successfully At Index:",user_index)
     elif choice ==4:
-        service.calculate_total_expenses
+        total = service.calculate_total_expenses()
+        print("Total:",total)
     elif choice == 5:
         service.delete_all_expense()
     elif choice == 6:
