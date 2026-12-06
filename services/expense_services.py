@@ -20,6 +20,8 @@ class ExpenseServices:
             print("Description:",expense.description)
             print("----------------")
 
+            found=True
+
             if not found:
                 print("No Expenses Found")
 

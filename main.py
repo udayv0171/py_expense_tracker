@@ -12,13 +12,13 @@ def show_menu():
     print("5.Delete All Expenses:")
     print("6.Exit")
 
-show_menu()
-
 choice=0
 
-choice=int(input("Enter You Choice:"))
+show_menu()
 
 while choice !=7:
+    choice=int(input("Enter You Choice:"))
+
 
     if choice == 1:
         amount = int(input("Enter Amount: "))
