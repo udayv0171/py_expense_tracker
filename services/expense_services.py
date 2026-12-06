@@ -7,7 +7,7 @@ class ExpenseServices:
 
     #Add Expense
     def add_expense(self, expense):
-        self.expenses.append(self.expense)
+        self.expenses.append(expense)
 
     #View Expense
     def view_expense(self):
