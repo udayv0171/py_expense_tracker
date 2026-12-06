@@ -5,9 +5,11 @@ class ExpenseServices:
     def __init__(self):
         self.expenses = []
 
+    #Add Expense
     def add_expense(self, expense):
         self.expenses.append(self.expense)
 
+    #View Expense
     def view_expense(self):
 
         found = False
@@ -21,6 +23,7 @@ class ExpenseServices:
             if not found:
                 print("No Expenses Found")
 
+    #Delete Expense
     def delete_expense(self, index):
         if index < 0 or index >=len(self.expenses):
             print("No Expense Found At Index:",index)
@@ -28,6 +31,12 @@ class ExpenseServices:
         self.expenses.pop(index)
         print("Expense Delete At Index:",index)
 
+    #Delet All Expense
+    def delete_all_expense(self):
+        if not self.expenses:
+            print("No Expenses To Delete")
+            return
+        else:
+            print("All Expense Delete Succesfully")
+
         
-
-
