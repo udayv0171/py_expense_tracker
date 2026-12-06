@@ -14,6 +14,8 @@ def show_menu():
 
 show_menu()
 
+choice=0
+
 choice=int(input("Enter You Choice:"))
 
 while choice !=7:
@@ -29,6 +31,7 @@ while choice !=7:
         print("Expense Added Successfully!")
         
     elif choice == 2:
+        print("Your Expenses")
         service.view_expense()
     elif choice == 3:
         user_index=int(input("Enter Index To Delete Expense:"))
