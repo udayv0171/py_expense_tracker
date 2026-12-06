@@ -20,3 +20,14 @@ class ExpenseServices:
 
             if not found:
                 print("No Expenses Found")
+
+    def delete_expense(self, index):
+        if index < 0 or index >=len(self.expenses):
+            print("No Expense Found At Index:",index)
+            return
+        self.expenses.pop(index)
+        print("Expense Delete At Index:",index)
+
+        
+
+
