@@ -37,6 +37,18 @@ class ExpenseServices:
             print("No Expenses To Delete")
             return
         else:
+            self.expenses.clear()
             print("All Expense Delete Succesfully")
 
+
+    #Calculate Total
+    def calculate_total_expenses(self):
+        total=0
+        if not self.expenses:
+            print("No Expenses To Calculate")
+            return total
+        for expense in self.expenses:
+            total +=expense.amount
+
+        return total
         
