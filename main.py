@@ -16,7 +16,7 @@ choice=0
 
 show_menu()
 
-while choice !=7:
+while choice !=6:
     choice=int(input("Enter You Choice:"))
 
 
@@ -43,4 +43,4 @@ while choice !=7:
     elif choice == 5:
         service.delete_all_expense()
     elif choice == 6:
-        pass
+        print("Exited")
