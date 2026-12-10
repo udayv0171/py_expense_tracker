@@ -51,7 +51,20 @@ def view_expense(self,expense):
 
         i+=1
 
+def calculate_total_expense(self):
 
-    
+    total = 0
+
+    size = self.get_size()
+
+    if size == 0:
+        print("No Expenses To Calculate")
+        return total
+
+    i = 0
+
+    while i < size:
+        total+=self.expenses[i].amount
+        return total
 
         
