@@ -6,7 +6,7 @@ class ExpenseServices:
     def __init__(self):
         self.expenses = []
 
-    # Get Size
+
     def get_size(self):
 
         count = 0 
@@ -17,7 +17,7 @@ class ExpenseServices:
         return count
 
 
-    # Add Expense
+
     def add_expense(self, expense):
 
         size = self.get_size()
@@ -35,7 +35,7 @@ class ExpenseServices:
         self.expenses = new_expenses
 
 
-    # View Expense
+
     def view_expense(self):
 
         size = self.get_size()
@@ -57,7 +57,7 @@ class ExpenseServices:
             i += 1
 
 
-    # Calculate Total Expense
+
     def calculate_total_expense(self):
 
         total = 0
@@ -77,7 +77,7 @@ class ExpenseServices:
         return total
 
 
-    # Delete All Expenses
+
     def del_all_expense(self):
 
         size = self.get_size()
@@ -90,7 +90,7 @@ class ExpenseServices:
         print("All Expenses Deleted")
 
 
-    # Delete Expense
+
     def delete_expense(self, index):
 
         size = self.get_size()
