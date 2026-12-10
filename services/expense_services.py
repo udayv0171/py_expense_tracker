@@ -67,4 +67,17 @@ def calculate_total_expense(self):
         total+=self.expenses[i].amount
         return total
 
-        
+
+def del_all_expense(self):
+
+    size = self.get_size()
+
+    if size == 0:
+        print("No Expenses To Delete")
+        return
+
+    self.expenses=[]
+    print("All Expenses Deleted")
+
+
+
