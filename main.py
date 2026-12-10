@@ -23,7 +23,7 @@ while choice != 6:
 
         amount=float(input("Enter Amount:"))
         category=str(input("Enter Category:"))
-        description=str(input("Enter Description"))
+        description=str(input("Enter Description:"))
 
         expense = Expense(amount,category,description)
 
@@ -40,12 +40,12 @@ while choice != 6:
     if choice == 3:
         user_index=int(input("Enter Index To Delete Expense:"))
 
-        service.delete_expense()
+        service.delete_expense(user_index)
 
 
 
     if choice == 4:
-        total = service.calculate_total_expenses()
+        total = service.calculate_total_expense()
 
         print("Total:",total)
 

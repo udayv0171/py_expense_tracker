@@ -6,16 +6,18 @@ class ExpenseServices:
     def __init__(self):
         self.expenses = []
 
+    # Get Size
     def get_size(self):
 
         count = 0 
 
         for expense in self.expenses:
-            cout += 1
+            count += 1
 
         return count
 
 
+    # Add Expense
     def add_expense(self, expense):
 
         size = self.get_size()
@@ -33,7 +35,8 @@ class ExpenseServices:
         self.expenses = new_expenses
 
 
-    def view_expense(self, expense):
+    # View Expense
+    def view_expense(self):
 
         size = self.get_size()
 
@@ -46,14 +49,15 @@ class ExpenseServices:
         while i < size:
             expense = self.expenses[i]
 
-            print("Amount:,")
-            print("Category:")
-            print("Description:")
+            print("Amount:", expense.amount)
+            print("Category:", expense.category)
+            print("Description:", expense.description)
             print("-----------------")
 
             i += 1
 
 
+    # Calculate Total Expense
     def calculate_total_expense(self):
 
         total = 0
@@ -68,9 +72,12 @@ class ExpenseServices:
 
         while i < size:
             total += self.expenses[i].amount
-            return total
+            i += 1
+
+        return total
 
 
+    # Delete All Expenses
     def del_all_expense(self):
 
         size = self.get_size()
@@ -83,6 +90,7 @@ class ExpenseServices:
         print("All Expenses Deleted")
 
 
+    # Delete Expense
     def delete_expense(self, index):
 
         size = self.get_size()
@@ -91,16 +99,22 @@ class ExpenseServices:
             print("No Expense To Delete")
             return
 
+        if index < 0 or index >= size:
+            print("Invalid Expense Index")
+            return
+
         new_expenses = [None] * (size - 1)
 
         i = 0
         j = 0
 
         while i < size:
-            new_expenses[i] = self.expenses[i]
-            j += 1
 
-        i += 1
+            if i != index:
+                new_expenses[j] = self.expenses[i]
+                j += 1
+
+            i += 1
 
         self.expenses = new_expenses
 
