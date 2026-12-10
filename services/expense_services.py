@@ -80,4 +80,28 @@ def del_all_expense(self):
     print("All Expenses Deleted")
 
 
+def delete_expense(self, index):
+
+    size = self.get_size()
+
+    if size == 0:
+        print("No Expense To Delete")
+        return
+
+    new_expenses = [None] * (size-1)
+
+    i = 0
+    j = 0
+
+
+    while i < size:
+        new_expenses[i]=self.expenses[i]
+        j+=1
+
+    i+=1
+
+    self.expenses=new_expenses
+
+    print("Expense Deleted At Index:",index)
+
 
