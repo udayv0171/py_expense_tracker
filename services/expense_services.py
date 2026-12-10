@@ -30,7 +30,28 @@ def add_expense(self,expense):
 
     self.expenses=new_expenses
 
-    
+
+def view_expense(self,expense):
+
+    size = self.get_size()
+
+    if size == 0:
+        print("No Expense To View")
+        return
+
+    i = 0 
+
+    while i < size:
+        expense = self.expenses[i]
+
+        print("Amount:,")
+        print("Category:")
+        print("Description:")
+        print("-----------------")
+
+        i+=1
+
+
     
 
         
