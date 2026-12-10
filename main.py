@@ -21,9 +21,9 @@ while choice != 6:
 
     if choice == 1:
 
-        amount=float(print("Enter Amount:"))
-        category=str(print("Enter Category:"))
-        description=str(print("Enter Description"))
+        amount=float(input("Enter Amount:"))
+        category=str(input("Enter Category:"))
+        description=str(input("Enter Description"))
 
         expense = Expense(amount,category,description)
 
