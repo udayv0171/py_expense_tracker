@@ -5,52 +5,32 @@ class ExpenseServices:
     def __init__(self):
         self.expenses = []
 
-    #Add Expense
-    def add_expense(self, expense):
-        self.expenses.append(expense)
+def get_size(self):
 
-    #View Expense
-    def view_expense(self):
+    count = 0 
 
-        found = False
-
-        for expense in self.expenses:
-            print("Amount:",expense.amount)
-            print("Category:",expense.category)
-            print("Description:",expense.description)
-            print("----------------")
-
-            found=True
-
-            if not found:
-                print("No Expenses Found")
-
-    #Delete Expense
-    def delete_expense(self, index):
-        if index < 0 or index >=len(self.expenses):
-            print("No Expense Found At Index:",index)
-            return
-        self.expenses.pop(index)
-        print("Expense Delete At Index:",index)
-
-    #Delet All Expense
-    def delete_all_expense(self):
-        if not self.expenses:
-            print("No Expenses To Delete")
-            return
-        else:
-            self.expenses.clear()
-            print("All Expense Delete Succesfully")
+    for expense in self.expenses:
+        cout+=1
+    return count
 
 
-    #Calculate Total
-    def calculate_total_expenses(self):
-        total=0
-        if not self.expenses:
-            print("No Expenses To Calculate")
-            return total
-        for expense in self.expenses:
-            total +=expense.amount
+def add_expense(self,expense):
 
-        return total
+    size = self.get_size()
+
+    new_expenses=[None] * (size+1)
+
+    i = 0 
+
+    while i < size:
+        new_expenses[i]=self.expenses[i]
+        i+=1
+
+    new_expenses[size] = expense
+
+    self.expenses=new_expenses
+
+    
+    
+
         
