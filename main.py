@@ -16,31 +16,45 @@ choice=0
 
 show_menu()
 
-while choice !=6:
-    choice=int(input("Enter You Choice:"))
-
+while choice != 6:
+    choice=int(input("Enter Your Choice:"))
 
     if choice == 1:
-        amount = int(input("Enter Amount: "))
-        category = input("Enter Category: ")
-        description = input("Enter Description: ")
 
-        exp = Expense(amount, category, description)
-        
-        service.add_expense(exp)
-        print("Expense Added Successfully!")
-        
-    elif choice == 2:
-        print("Your Expenses")
+        amount=float(print("Enter Amount:"))
+        category=str(print("Enter Category:"))
+        description=str(print("Enter Description"))
+
+        expense = Expense(amount,category,description)
+
+        service.add_expense(expense)
+        print("Expense Added Successfully")
+
+
+
+    if choice == 2:
         service.view_expense()
-    elif choice == 3:
+
+
+
+    if choice == 3:
         user_index=int(input("Enter Index To Delete Expense:"))
-        service.delete_expense(user_index)
-        print("Expense Deleted Successfully At Index:",user_index)
-    elif choice ==4:
+
+        service.delete_expense()
+
+
+
+    if choice == 4:
         total = service.calculate_total_expenses()
+
         print("Total:",total)
-    elif choice == 5:
-        service.delete_all_expense()
-    elif choice == 6:
+
+
+    if choice == 5:
+        service.del_all_expense()
+
+
+    if choice == 6:
         print("Exited")
+        
+
